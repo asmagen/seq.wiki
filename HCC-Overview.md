@@ -8,6 +8,7 @@ This separation is required to decouple scDissector operations from the ongoing 
 The **_metadata_** folder in _clustering_data_liver_metadata_and_results_ contains more comprehensive information about patients and clusters, including:
 1. metadata_clinical for patient clinical-demographic features
 1. cluster_hierarchy for mapping of clusters to cluster groups
+We also store these metadata in a secure system called Airtable, which provides a much better interface to explore and edit the metadata than Excel.
 
 ## Load scDissector
 The general strategy to load scDissector for any clustering analysis is:
