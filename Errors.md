@@ -1,0 +1,5 @@
+Please read the error, or at least it's last few lines, because they usually do give a reasonably interpretable explanation of the problem which might help you resolve it.
+
+* The most common error is **_vector memory exhausted (limit reached?)_**, meaning your computer doesn't have the memory resources to load all the data. There's no way around it other than clearly loading less samples. Try loading only one chemistry (V2 for example) or a subset of patients. The annotation is in the metadata folder _sample_annots_ file.
+* Sometimes scDissector crashes unexpectedly due to various bugs. Please email Effi with the exact information about it so he can address that at some point. In the meanwhile, close the scDissector window in case it's still there but appears blank, and click the red stop sign in R studio. Then you can run it again and start over. Note that you don't need to reload the data if you used the precompiled file.
+![](https://github.com/asmagen/seq/blob/master/Screen%20Shot%202020-08-03%20at%207.30.24%20AM.png)
